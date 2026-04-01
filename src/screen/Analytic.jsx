@@ -30,7 +30,7 @@ export default function Analytic() {
             </div>
 
             {/* Chart Section */}
-            <div className="h-[300px] w-[50%]">
+            <div className="h-75 w-[50%]">
                 <ResponsiveContainer width="100%" height="100%">
                     <AreaChart data={data}>
                         <defs>
